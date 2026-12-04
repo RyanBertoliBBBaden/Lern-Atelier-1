@@ -78,8 +78,8 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] neues Projekt anfangen mit Andreas
-- [ ] Tadeas' Spiel ausprobieren und helfen Bugs zu suchen
+- [X] neues Projekt anfangen mit Andreas
+- [X] Tadeas' Spiel ausprobieren und helfen Bugs zu suchen
 - [ ] Modul 162 | LA_162_1731_Statistik.docx | bearbeiten
 
 
@@ -90,8 +90,8 @@ und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
 Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
-
-...Ihr Text...
+Ich habe heute mitgeholfen Tadeas' Spiel auf Bugs zu überprüfen. Es laggt bei meinem Laptop irgendwie stark, sodass es ziemlich unübersichtlich ist.
+Andreas und ich haben angefangen zu besprechen was wir gerne als Projekt zusammen machen würden. Das Modul habe ich nicht fertig gemacht.
 
 
 <!--
