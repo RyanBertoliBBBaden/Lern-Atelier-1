@@ -42,13 +42,8 @@ Was möchten Sie generell im Vergleich zur letzten Lernperiode anpassen?
 ...Ihr Text...
 
 ### Projekte / neue Technologien
-<!--
-Was für Projekte/neue Technologien möchten Sie gerne in dieser Lernperiode lernen?
-Verlinken Sie zu den GitHub Repos Ihrer Projekte.
-(Können Sie später nach und nach einfügen.)
--->
 
-...Ihr Text...
+Geometry Dash nachbau mit Andreas, Godot Engine kennenlernen.
 
 ### Generelle Ziele
 <!--
