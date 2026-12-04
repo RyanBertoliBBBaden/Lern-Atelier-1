@@ -67,7 +67,7 @@ Tagesüberschrift eines dieser Schlüsselwörter allein auf eine Zeile:
 absence, absent, Absenz, abwesend, krank, Krankheit.
 -->
 
-### Planung 30.10.2026
+### Planung 04.12.2026
 <!--
 Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
 Umfang: ca. 30 - 60 Minuten je Arbeitspaket
@@ -79,8 +79,8 @@ Beispiele:
 -->
 
 - [ ] neues Projekt anfangen mit Andreas
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Tadeas' Spiel ausprobieren und helfen Bugs zu suchen
+- [ ] Modul 162 | LA_162_1731_Statistik.docx | bearbeiten
 
 
 #### Tagesreflexion
