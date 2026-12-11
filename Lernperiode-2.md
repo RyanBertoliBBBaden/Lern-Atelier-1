@@ -104,8 +104,8 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] neues Projekt anfangen mit Lennard und Andreas
-- [ ] Modul 117 | LA_117_1700_EigenesNetzwerk.docx | bearbeiten
+- [X] neues Projekt anfangen mit Lennard und Andreas
+- [X] Modul 117 | LA_117_1700_EigenesNetzwerk.docx | bearbeiten
 - [ ] Modul 162 | Präsentationen anschauen und lernen
 
 
