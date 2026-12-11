@@ -93,6 +93,34 @@ Andreas und ich haben angefangen zu besprechen was wir gerne als Projekt zusamme
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
 
+### Planung 11.12.2026
+<!--
+Planen Sie 3 bis 5 **klar messbare** Arbeitspakete.
+Umfang: ca. 30 - 60 Minuten je Arbeitspaket
+Markieren Sie beendete Arbeitspakete mit einem x.
+
+Beispiele:
+- [ ] noch nicht erledigte Aufgabe
+- [x] erledigte Aufgabe
+-->
+
+- [ ] neues Projekt anfangen mit Lennard und Andreas
+- [ ] Modul 117 | LA_117_1700_EigenesNetzwerk.docx | bearbeiten
+- [ ] Modul 162 | Präsentationen anschauen und lernen
+
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+
+<!--
+Fügen Sie hier die weiteren Tage der Lernperiode ein.
+-->
+
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
